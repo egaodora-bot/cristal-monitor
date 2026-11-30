@@ -1,10 +1,10 @@
 {
   "source": "JMA/P2PQuake",
-  "earthquake_time": "2026/11/30 12:08:00",
-  "place": "アリューシャン列島ラット諸島",
-  "lat": 51.6,
-  "lon": 177.0,
-  "depth_km": -1.0,
-  "magnitude": 7.5,
+  "earthquake_time": "2026/11/30 19:10:00",
+  "place": "茨城県北部",
+  "lat": 36.8,
+  "lon": 140.6,
+  "depth_km": 10.0,
+  "magnitude": 3.9,
   "max_intensity": ""
 }
