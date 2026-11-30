@@ -1,10 +1,10 @@
 {
   "source": "JMA/P2PQuake",
-  "earthquake_time": "2026/11/30 03:28:00",
-  "place": "熊本県熊本地方",
-  "lat": 32.5,
-  "lon": 130.6,
-  "depth_km": 0.0,
-  "magnitude": 2.6,
+  "earthquake_time": "2026/11/30 12:08:00",
+  "place": "アリューシャン列島ラット諸島",
+  "lat": 51.6,
+  "lon": 177.0,
+  "depth_km": -1.0,
+  "magnitude": 7.5,
   "max_intensity": ""
 }
