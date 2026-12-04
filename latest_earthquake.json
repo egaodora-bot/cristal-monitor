@@ -1,10 +1,10 @@
 {
   "source": "JMA/P2PQuake",
-  "earthquake_time": "2026/12/04 04:51:00",
-  "place": "東京都多摩東部",
-  "lat": 35.7,
-  "lon": 139.4,
-  "depth_km": 140.0,
-  "magnitude": 3.9,
+  "earthquake_time": "2026/12/04 18:32:00",
+  "place": "福島県沖",
+  "lat": 37.5,
+  "lon": 141.9,
+  "depth_km": 40.0,
+  "magnitude": 4.0,
   "max_intensity": ""
 }
