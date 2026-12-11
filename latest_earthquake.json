@@ -1,10 +1,10 @@
 {
   "source": "JMA/P2PQuake",
-  "earthquake_time": "2026/12/11 02:31:00",
-  "place": "鹿児島県薩摩地方",
-  "lat": 32.1,
-  "lon": 130.4,
-  "depth_km": 10.0,
-  "magnitude": 2.2,
+  "earthquake_time": "2026/12/11 16:52:00",
+  "place": "網走地方",
+  "lat": 43.6,
+  "lon": 143.8,
+  "depth_km": 0.0,
+  "magnitude": 2.7,
   "max_intensity": ""
 }
