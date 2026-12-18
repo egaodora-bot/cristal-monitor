@@ -1,10 +1,10 @@
 {
   "source": "JMA/P2PQuake",
-  "earthquake_time": "2026/12/19 00:12:00",
-  "place": "青森県東方沖",
-  "lat": 41.0,
-  "lon": 141.7,
-  "depth_km": 80.0,
-  "magnitude": 3.6,
+  "earthquake_time": "2026/12/19 04:40:00",
+  "place": "栃木県北部",
+  "lat": 36.6,
+  "lon": 139.4,
+  "depth_km": 10.0,
+  "magnitude": 2.9,
   "max_intensity": ""
 }
