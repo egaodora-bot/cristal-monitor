@@ -1,10 +1,10 @@
 {
   "source": "JMA/P2PQuake",
-  "earthquake_time": "2026/12/19 04:40:00",
-  "place": "栃木県北部",
-  "lat": 36.6,
-  "lon": 139.4,
+  "earthquake_time": "2026/12/19 08:27:00",
+  "place": "福井県嶺北",
+  "lat": 35.9,
+  "lon": 136.6,
   "depth_km": 10.0,
-  "magnitude": 2.9,
+  "magnitude": 2.4,
   "max_intensity": ""
 }
