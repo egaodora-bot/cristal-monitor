@@ -1,10 +1,10 @@
 {
   "source": "JMA/P2PQuake",
-  "earthquake_time": "2026/12/21 02:51:00",
-  "place": "宮城県北部",
-  "lat": 38.6,
-  "lon": 141.1,
+  "earthquake_time": "2026/12/21 15:54:00",
+  "place": "千葉県東方沖",
+  "lat": 35.8,
+  "lon": 140.9,
   "depth_km": 20.0,
-  "magnitude": 2.9,
+  "magnitude": 4.3,
   "max_intensity": ""
 }
