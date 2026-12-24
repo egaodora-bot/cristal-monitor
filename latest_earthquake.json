@@ -1,10 +1,10 @@
 {
   "source": "JMA/P2PQuake",
-  "earthquake_time": "2026/12/24 10:55:00",
-  "place": "愛媛県南予",
-  "lat": 33.5,
-  "lon": 132.4,
+  "earthquake_time": "2026/12/24 13:06:00",
+  "place": "千葉県南東沖",
+  "lat": 34.8,
+  "lon": 141.0,
   "depth_km": 40.0,
-  "magnitude": 4.0,
+  "magnitude": 4.9,
   "max_intensity": ""
 }
