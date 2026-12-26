@@ -1,10 +1,10 @@
 {
   "source": "JMA/P2PQuake",
-  "earthquake_time": "2026/12/26 12:30:00",
-  "place": "千葉県北東部",
-  "lat": 35.9,
-  "lon": 140.5,
-  "depth_km": 40.0,
-  "magnitude": 3.4,
+  "earthquake_time": "2026/12/26 16:44:00",
+  "place": "新潟県下越地方",
+  "lat": 37.8,
+  "lon": 139.3,
+  "depth_km": 10.0,
+  "magnitude": 2.3,
   "max_intensity": ""
 }
