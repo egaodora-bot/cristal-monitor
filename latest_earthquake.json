@@ -1,10 +1,10 @@
 {
   "source": "JMA/P2PQuake",
-  "earthquake_time": "2026/12/25 21:49:00",
-  "place": "熊本県球磨地方",
-  "lat": 32.3,
-  "lon": 130.8,
+  "earthquake_time": "2026/12/26 09:32:00",
+  "place": "山口県中部",
+  "lat": 34.2,
+  "lon": 131.5,
   "depth_km": 10.0,
-  "magnitude": 3.9,
+  "magnitude": 3.1,
   "max_intensity": ""
 }
